@@ -1,2 +1,2 @@
-import {getApplicationsRoute} from "@/app/routes/application.route"
+import {getApplicationsRoute} from "@/app/routes/applications.route"
 export default getApplicationsRoute
